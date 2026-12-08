@@ -1,0 +1,32 @@
+#BlueJ class context
+#Mon Dec 07 21:39:40 EST 2026
+comment0.target=Fox
+comment0.text=\r\n A simple model of a fox.\r\n Foxes age, move, eat rabbits, and die.\r\n \r\n @author David J. Barnes and Michael K\u00F6lling\r\n @version 7.0\r\n
+comment1.params=randomAge location
+comment1.target=Fox(boolean, Location)
+comment1.text=\r\n Create a fox. A fox can be created as a new born (age zero\r\n and not hungry) or with a random age and food level.\r\n \r\n @param randomAge If true, the fox will have random age and hunger level.\r\n @param location The location within the field.\r\n
+comment10.target=int breed()
+comment10.text=\r\n Generate a number representing the number of births,\r\n if it can breed.\r\n @return The number of births (may be zero).\r\n
+comment11.target=boolean canBreed()
+comment11.text=\r\n A fox can breed if it has reached the breeding age.\r\n
+comment12.target=void setDead()
+comment12.text=\r\n Indicate that the fox is no longer alive.\r\n It is removed from the field.\r\n
+comment2.params=currentField nextFieldState
+comment2.target=void hunt(Field, Field)
+comment2.text=\r\n This is what the fox does most of the time\: it hunts for\r\n rabbits. In the process, it might breed, die of hunger,\r\n or die of old age.\r\n @param currentField The field currently occupied.\r\n @param nextFieldState The updated field.\r\n
+comment3.target=boolean isAlive()
+comment3.text=\r\n Check whether the fox is alive or not.\r\n @return True if the fox is still alive.\r\n
+comment4.target=Location getLocation()
+comment4.text=\r\n Return the fox's location.\r\n @return The fox's location.\r\n
+comment5.target=java.lang.String toString()
+comment6.target=void incrementAge()
+comment6.text=\r\n Increase the age. This could result in the fox's death.\r\n
+comment7.target=void incrementHunger()
+comment7.text=\r\n Make this fox more hungry. This could result in the fox's death.\r\n
+comment8.params=field
+comment8.target=Location findFood(Field)
+comment8.text=\r\n Look for rabbits adjacent to the current location.\r\n Only the first live rabbit is eaten.\r\n @param field The field currently occupied.\r\n @return Where food was found, or null if it wasn't.\r\n
+comment9.params=nextFieldState freeLocations
+comment9.target=void giveBirth(Field, java.util.List)
+comment9.text=\r\n Check whether this fox is to give birth at this step.\r\n New births will be made into free adjacent locations.\r\n @param freeLocations The locations that are free in the current field.\r\n
+numComments=13

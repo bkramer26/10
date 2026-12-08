@@ -1,0 +1,5 @@
+#BlueJ class context
+#Mon Dec 07 21:39:40 EST 2026
+comment0.target=Location
+comment0.text=\r\n Represent a location in a rectangular grid.\r\n\r\n @author David J. Barnes and Michael K\u00F6lling\r\n @version 7.0\r\n
+numComments=1
